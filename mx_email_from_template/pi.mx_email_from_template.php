@@ -48,6 +48,11 @@ class Mx_email_from_template
     protected $package;
 
     /**
+     * Add-on information returned by the application.
+     */
+    public $info;
+
+    /**
      * Plugin return data
      *
      * @var        string
